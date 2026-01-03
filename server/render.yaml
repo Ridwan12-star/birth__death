@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: birth-registration-api
+    env: node
+    buildCommand: cd server && npm install
+    startCommand: cd server && npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGO_URI
+        sync: false  # Set this in Render dashboard
+      - key: JWT_SECRET
+        sync: false  # Set this in Render dashboard
+      - key: PORT
+        value: 10000  # Render sets this automatically, but we can specify
+

@@ -1,0 +1,32 @@
+{
+    "name": "birth-registration-server",
+    "version": "1.0.0",
+    "description": "Backend for Birth and Death Registration System",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js",
+        "dev": "nodemon server.js",
+        "create-users": "node create_test_users.js",
+        "check-setup": "node check_setup.js",
+        "pm2:start": "pm2 start ecosystem.config.js",
+        "pm2:stop": "pm2 stop birth-registration-api",
+        "pm2:restart": "pm2 restart birth-registration-api",
+        "pm2:delete": "pm2 delete birth-registration-api",
+        "pm2:logs": "pm2 logs birth-registration-api",
+        "pm2:status": "pm2 status"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "bcryptjs": "^3.0.0",
+        "cors": "^2.8.5",
+        "dotenv": "^16.4.5",
+        "express": "^4.19.2",
+        "jsonwebtoken": "^9.0.2",
+        "mongoose": "^8.2.4"
+    },
+    "devDependencies": {
+        "nodemon": "^3.1.11"
+    }
+}
